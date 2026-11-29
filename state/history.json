@@ -1230,6 +1230,14 @@
    "title": "📖 이번 주 ETF 용어: 설정·환매",
    "post_id": "18119733259858927",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgR3pA6nCnL"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "10:00",
+   "kind": "news",
+   "title": "📖 이번 주 ETF 용어: TR(토탈리턴)",
+   "post_id": "18103118042466457",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgUa_sflpDk"
   }
  ],
  "replied": [
@@ -1542,14 +1550,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-02T19:07+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "10:00 9시간 지연 → 이 회차 포기"
-  },
   {
    "time": "2026-11-03T02:25+09:00",
    "slot": "10:00",
@@ -2741,6 +2741,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "Threads 토큰은 갱신됐지만 GH_PAT Secret 이 없어 저장 못 함 — 수동으로 재발급해 THREADS_ACCESS_TOKEN Secret 교체 필요 (만료 2026-11-30)."
+  },
+  {
+   "time": "2026-11-29T17:40+09:00",
+   "slot": "10:00",
+   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DgUa_sflpDk",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 이후는 다음 실행에서 이어서; Threads 토큰은 갱신됐지만 GH_PAT Secret 이 없어 저장 못 함 — 수동으로 재발급해 THREADS_ACCESS_TOKEN Secret 교체 필요 (만료 2026-11-30)."
   }
  ]
 }
