@@ -9,7 +9,7 @@
   "12:00",
   "17:00"
  ],
- "next_episode": 47,
+ "next_episode": 48,
  "episodes": [
   {
    "ep": 1,
@@ -470,6 +470,16 @@
    "post_id": "17905758081608721",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgWZZu3AOKf",
    "images": "queue/daily/2026-11-30/1200.png"
+  },
+  {
+   "ep": 47,
+   "date": "2026-12-01",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 커버드콜편",
+   "topic": "커버드콜 ETF",
+   "post_id": "18123490354976578",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgY-KgeDSce",
+   "images": "queue/daily/2026-12-01/1200.png"
   }
  ],
  "posts": [
@@ -1587,14 +1597,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-04T17:04+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DfT_AeAmzOr",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-05T00:43+09:00",
    "slot": "10:00",
@@ -2786,6 +2788,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-01T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.47 툰 게시 https://www.threads.com/@etf_hipo/post/DgY-KgeDSce",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
