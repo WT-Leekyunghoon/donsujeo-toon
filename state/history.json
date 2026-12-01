@@ -1282,6 +1282,14 @@
    "title": "📖 오늘의 ETF 용어: 환헤지(H)",
    "post_id": "18390566551237783",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgYwZjwDPfz"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "17:00",
+   "kind": "news",
+   "title": "🔎 국내 ETF 소개: KODEX 보험",
+   "post_id": "18035657999681164",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgZgd0RFgk2"
   }
  ],
  "replied": [
@@ -1598,14 +1606,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-05T09:52+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-05T10:04+09:00",
    "slot": "10:00",
@@ -2794,6 +2794,14 @@
    "time": "2026-12-01T16:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-01T17:04+09:00",
+   "slot": "17:00",
+   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DgZgd0RFgk2",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
