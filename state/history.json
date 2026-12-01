@@ -1588,14 +1588,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-04T16:27+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-11-04T17:04+09:00",
    "slot": "17:00",
    "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DfT_AeAmzOr",
@@ -2786,6 +2778,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "12:00 이후는 다음 실행에서 이어서"
+  },
+  {
+   "time": "2026-12-01T10:05+09:00",
+   "slot": "10:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
   }
  ]
 }
