@@ -1308,6 +1308,14 @@
    "title": "📖 오늘의 ETF 용어: 액티브 ETF",
    "post_id": "18119538938276339",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgbVLihGmnd"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "17:00",
+   "kind": "news",
+   "title": "🔎 국내 ETF 소개: KODEX 삼성그룹",
+   "post_id": "18393899155226091",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgcFOHxFWcO"
   }
  ],
  "replied": [
@@ -1625,14 +1633,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-06T01:24+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-06T09:19+09:00",
    "slot": "10:00",
@@ -2821,6 +2821,14 @@
    "time": "2026-12-02T16:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-02T17:04+09:00",
+   "slot": "17:00",
+   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DgcFOHxFWcO",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
