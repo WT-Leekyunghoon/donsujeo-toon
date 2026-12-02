@@ -1316,6 +1316,14 @@
    "title": "🔎 국내 ETF 소개: KODEX 삼성그룹",
    "post_id": "18393899155226091",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgcFOHxFWcO"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "19:30",
+   "kind": "news",
+   "title": "워런 버핏 추모 카드",
+   "post_id": "17955266976341503",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgcWtffoATL"
   }
  ],
  "replied": [
@@ -1633,14 +1641,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-06T10:04+09:00",
-   "slot": "10:00",
-   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DfYYeaYlMMq",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 이후는 다음 실행에서 이어서"
-  },
   {
    "time": "2026-11-06T12:04+09:00",
    "slot": "12:00",
@@ -2832,6 +2832,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-02T19:37+09:00",
+   "slot": "19:30",
+   "result": "19:30 news 게시 https://www.threads.com/@etf_hipo/post/DgcWtffoATL",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ]
 }
