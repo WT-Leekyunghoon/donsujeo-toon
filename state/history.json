@@ -1324,6 +1324,14 @@
    "title": "워런 버핏 추모 카드",
    "post_id": "17955266976341503",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgcWtffoATL"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "10:00",
+   "kind": "news",
+   "title": "📖 오늘의 ETF 용어: 변동금리채(FRN)",
+   "post_id": "18338666314263170",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgd6AZrmv4l"
   }
  ],
  "replied": [
@@ -1641,14 +1649,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-06T16:53+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-06T17:04+09:00",
    "slot": "17:00",
@@ -2840,6 +2840,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-03T10:04+09:00",
+   "slot": "10:00",
+   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/Dgd6AZrmv4l",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
