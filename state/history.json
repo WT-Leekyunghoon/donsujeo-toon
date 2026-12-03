@@ -1660,14 +1660,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-07T22:56+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DfcVp_iFmnV",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 10시간 지연 → 이 회차 포기"
-  },
-  {
    "time": "2026-11-08T16:15+09:00",
    "slot": "10:00",
    "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DfeMgbcjvIa",
@@ -2858,6 +2850,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-03T16:04+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ]
 }
