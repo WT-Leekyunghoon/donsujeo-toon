@@ -9,7 +9,7 @@
   "12:00",
   "17:00"
  ],
- "next_episode": 50,
+ "next_episode": 51,
  "episodes": [
   {
    "ep": 1,
@@ -500,6 +500,16 @@
    "post_id": "18115366274599983",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgeHyrwoXmd",
    "images": "queue/daily/2026-12-03/1200.png"
+  },
+  {
+   "ep": 50,
+   "date": "2026-12-04",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 순자산편",
+   "topic": "ETF 순자산(AUM)",
+   "post_id": "18128902879928554",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DggsgD8oKex",
+   "images": "queue/daily/2026-12-04/1200.png"
   }
  ],
  "posts": [
@@ -1677,14 +1687,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-10T10:06+09:00",
-   "slot": "10:00",
-   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/Dfir30blT6c",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 이후는 다음 실행에서 이어서"
-  },
   {
    "time": "2026-11-10T12:04+09:00",
    "slot": "12:00",
@@ -2876,6 +2878,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 53분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-04T12:04+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.50 툰 게시 https://www.threads.com/@etf_hipo/post/DggsgD8oKex",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
