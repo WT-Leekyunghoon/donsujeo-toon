@@ -1678,14 +1678,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-10T09:44+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-11-10T10:06+09:00",
    "slot": "10:00",
    "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/Dfir30blT6c",
@@ -2876,6 +2868,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-04T10:57+09:00",
+   "slot": "10:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "직전 게시 53분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
   }
  ]
 }
