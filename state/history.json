@@ -1394,6 +1394,14 @@
    "title": "📖 이번 주 ETF 용어: 총보수",
    "post_id": "17942419248122750",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgjDspZkX-4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "17:00",
+   "kind": "news",
+   "title": "📌 주말 체크포인트: 해외지수 ETF와 시차",
+   "post_id": "17998007370117130",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgjzx5ynG9l"
   }
  ],
  "replied": [
@@ -1713,14 +1721,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-11T17:04+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DfmAi25FRLU",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-12T01:04+09:00",
    "slot": "10:00",
@@ -2912,6 +2912,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "17:00 이후는 다음 실행에서 이어서"
+  },
+  {
+   "time": "2026-12-05T17:05+09:00",
+   "slot": "17:00",
+   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/Dgjzx5ynG9l",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ]
 }
