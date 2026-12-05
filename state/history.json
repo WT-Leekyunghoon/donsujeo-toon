@@ -1376,6 +1376,14 @@
    "title": "🔎 국내 ETF 소개: KODEX 200미국채혼합50",
    "post_id": "18180649021455817",
    "permalink": "https://www.threads.com/@etf_hipo/post/DghO321lhdP"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "10:00",
+   "kind": "news",
+   "title": "📖 이번 주 ETF 용어: 총보수",
+   "post_id": "17942419248122750",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgjDspZkX-4"
   }
  ],
  "replied": [
@@ -1695,14 +1703,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-11T16:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-11T16:42+09:00",
    "slot": "17:00",
@@ -2894,6 +2894,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-05T10:05+09:00",
+   "slot": "10:00",
+   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DgjDspZkX-4",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
