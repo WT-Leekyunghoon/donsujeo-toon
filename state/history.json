@@ -1420,6 +1420,14 @@
    "title": "📖 이번 주 ETF 용어: 적립식 투자",
    "post_id": "18079414334471041",
    "permalink": "https://www.threads.com/@etf_hipo/post/DglofHaEZ0N"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "17:00",
+   "kind": "news",
+   "title": "📌 다음 주 체크포인트: FOMC·미국 물가·동시만기",
+   "post_id": "18002712320823028",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DgmYlGMG_ID"
   }
  ],
  "replied": [
@@ -1595,6 +1603,7 @@
   "18114875819141540",
   "18114983474176604",
   "18115323347125276",
+  "18115327193616847",
   "18115342007236736",
   "18116605769094744",
   "18117540134113306",
@@ -1739,14 +1748,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-12T16:04+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-12T17:14+09:00",
    "slot": "17:00",
@@ -2938,6 +2939,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "17:00 이후는 다음 실행에서 이어서"
+  },
+  {
+   "time": "2026-12-06T17:06+09:00",
+   "slot": "17:00",
+   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DgmYlGMG_ID",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ]
 }
