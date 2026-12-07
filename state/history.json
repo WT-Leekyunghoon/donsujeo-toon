@@ -9,7 +9,7 @@
   "12:00",
   "17:00"
  ],
- "next_episode": 53,
+ "next_episode": 54,
  "episodes": [
   {
    "ep": 1,
@@ -530,6 +530,16 @@
    "post_id": "18377300737215362",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dgl2PV1FVrY",
    "images": "queue/daily/2026-12-06/1200.png"
+  },
+  {
+   "ep": 53,
+   "date": "2026-12-07",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 업종 비중편",
+   "topic": "업종 비중(지수별 하락폭 차이)",
+   "post_id": "18123087575078218",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgoa5MzDIFA",
+   "images": "queue/daily/2026-12-07/1200.png"
   }
  ],
  "posts": [
@@ -1758,14 +1768,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-13T16:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-11-13T16:50+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -2956,6 +2958,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-07T12:04+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.53 툰 게시 https://www.threads.com/@etf_hipo/post/Dgoa5MzDIFA",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
