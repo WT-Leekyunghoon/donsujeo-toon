@@ -1776,14 +1776,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-14T23:28+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 11시간 지연 → 이 회차 포기; 17:00 6시간 지연 → 이 회차 포기"
-  },
-  {
    "time": "2026-11-15T16:48+09:00",
    "slot": "10:00",
    "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DfwR1gflTNu",
@@ -2974,6 +2966,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-07T18:44+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ]
 }
