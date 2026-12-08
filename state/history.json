@@ -9,7 +9,7 @@
   "12:00",
   "17:00"
  ],
- "next_episode": 54,
+ "next_episode": 55,
  "episodes": [
   {
    "ep": 1,
@@ -540,6 +540,16 @@
    "post_id": "18123087575078218",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dgoa5MzDIFA",
    "images": "queue/daily/2026-12-07/1200.png"
+  },
+  {
+   "ep": 54,
+   "date": "2026-12-08",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 자산배분편",
+   "topic": "자산배분",
+   "post_id": "18119208815139931",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgq_uOPEfQ5",
+   "images": "queue/daily/2026-12-08/1200.png"
   }
  ],
  "posts": [
@@ -1784,14 +1794,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-16T12:04+09:00",
-   "slot": "12:00",
-   "result": "12:00 EP.36 툰 게시 https://www.threads.com/@etf_hipo/post/DfyWKwCm74E",
-   "replies": 0,
-   "hidden": 0,
-   "note": "17:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-11-16T16:04+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -2982,6 +2984,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-08T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.54 툰 게시 https://www.threads.com/@etf_hipo/post/Dgq_uOPEfQ5",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
