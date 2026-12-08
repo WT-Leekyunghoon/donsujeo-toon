@@ -5,9 +5,9 @@
   "token_expires_at": "2027-01-25"
  },
  "schedule_kst": [
-  "10:00",
   "12:00",
-  "17:00"
+  "17:00",
+  "21:00"
  ],
  "next_episode": 55,
  "episodes": [
@@ -1794,14 +1794,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-16T16:54+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-11-16T17:04+09:00",
    "slot": "17:00",
    "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/Dfy4eH7Gxq5",
@@ -2992,6 +2984,15 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-08T16:03+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
- ]
+ ],
+ "pending_replies": []
 }
