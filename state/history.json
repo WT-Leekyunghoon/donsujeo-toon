@@ -1454,6 +1454,14 @@
    "title": "🔎 국내 ETF 소개: KODEX 운송",
    "post_id": "18119755976026587",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dgo9NhZG_dz"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "10:00",
+   "kind": "news",
+   "title": "📖 오늘의 ETF 용어: MDD(최대낙폭)",
+   "post_id": "18211180315374388",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgqx7SfGVd8"
   }
  ],
  "replied": [
@@ -1775,14 +1783,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-16T09:12+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-16T10:04+09:00",
    "slot": "10:00",
@@ -2974,6 +2974,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-08T10:04+09:00",
+   "slot": "10:00",
+   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/Dgqx7SfGVd8",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 이후는 다음 실행에서 이어서"
   }
  ]
 }
