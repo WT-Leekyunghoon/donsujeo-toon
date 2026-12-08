@@ -1,7 +1,7 @@
 """run_episode.py — 하마의 ETF 도전기 GitHub Actions 러너 v3 (큐 방식, LLM 불필요)
 
 2026-10-06 새 계정·새 캐릭터(하마)로 재시작. 하루 3회 (KST):
-  10:00  ETF 상식 글 (아침 경제 이슈 접목) — 2026-10-13~ 다시 10:00 (10-07~10-12 는 09:50)
+  (2026-12-09~) 12:00 하마툰 · 21:00 ETF 글 · 17:00 새 상품/제도 있는 날만 (이전: 10:00 글)
   12:00  하마 4컷툰 (Gemini로 미리 만든 완성 이미지 1장 + 글)
   17:00  ETF 상식 글 (오늘 경제 이슈 접목)
 
@@ -31,7 +31,8 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "WT-Leekyunghoon/donsujeo-toon")
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
 KST = ZoneInfo("Asia/Seoul")
 
-SLOT_TYPE = {"10:00": "news", "12:00": "toon", "17:00": "news"}   # 2026-10-06~ 하루 3회
+SLOT_TYPE = {"12:00": "toon", "17:00": "news", "21:00": "news"}   # 2026-12-09~ 12시 툰 · 21시 글 · 17시는 새 상품/제도 있는 날만
+OPTIONAL_SLOTS = {"17:00"}   # 파일이 없으면 조용히 건너뜀
 TIP_SOURCE: dict[str, str] = {}        # 팁 슬롯 없음 (v3)
 SERIES_TAG = "하마의ETF도전기"          # (옛 형식) 해시태그 회차 표기 — 2026-10-06 부터 해시태그 금지, 회차는 history 로만 추적
 
@@ -467,6 +468,14 @@ def handle_comments(hist: dict):
                     hidden.add(rid)
                     n_hidden += 1
                 continue
+            if not any(k in txt for k in ASK_PICK):
+                # 2026-12-09~ 모든 답글에 하마 말투 대댓글: 예약 작업(Claude)이 state/reply_queue.json 에 답을 써 두면 다음 실행이 올린다
+                pend = hist.setdefault("pending_replies", [])
+                if not any(x["rid"] == rid for x in pend):
+                    pend.append({"rid": rid, "post": e.get("title", ""), "username": rp.get("username", ""),
+                                 "text": txt[:300], "date": datetime.now(KST).isoformat(timespec="minutes")})
+                replied.add(rid)
+                continue
             if any(k in txt for k in ASK_PICK) and n_replied < MAX_REPLIES:
                 _, c = api("POST", f"{UID}/threads", media_type="TEXT",
                            text=PICK_REPLY, reply_to_id=rid)
@@ -477,6 +486,34 @@ def handle_comments(hist: dict):
                     if "id" in pub:
                         n_replied += 1
             replied.add(rid)  # 답 안 한 것도 재검토 방지
+    # Claude 가 써 둔 대댓글 게시
+    qf = ROOT / "state" / "reply_queue.json"
+    if qf.exists():
+        try:
+            queue = json.loads(qf.read_text() or "[]")
+        except Exception:
+            queue = []
+        left_q = []
+        pend = hist.setdefault("pending_replies", [])
+        for item in queue:
+            rid, text = item.get("rid"), (item.get("text") or "").strip()
+            if not rid or not text:
+                continue
+            if n_replied >= MAX_REPLIES:
+                left_q.append(item); continue
+            _, c = api("POST", f"{UID}/threads", media_type="TEXT", text=text[:480], reply_to_id=rid)
+            ok = False
+            if "id" in c:
+                time.sleep(5)
+                _, pub = api("POST", f"{UID}/threads_publish", creation_id=c["id"])
+                ok = "id" in pub
+            if ok:
+                n_replied += 1
+                pend[:] = [x for x in pend if x["rid"] != rid]
+            else:
+                left_q.append(item)
+        qf.write_text(json.dumps(left_q, ensure_ascii=False, indent=1))
+        hist["pending_replies"] = pend[-200:]
     hist["replied"] = sorted(replied)[-2000:]
     hist["hidden"] = sorted(hidden)[-2000:]
     return n_replied, n_hidden
@@ -571,7 +608,7 @@ def main():
                 break
             ok, why = slot_due(hist, date, slot)
             if not ok:
-                if why not in ("아직 시각 전", "이미 게시됨"):
+                if why not in ("아직 시각 전", "이미 게시됨") and not (why == "콘텐츠 파일 없음" and slot in OPTIONAL_SLOTS):
                     note.append(f"{slot} {why}")
                 continue
             kind = slot_types.get(slot, "toon")
