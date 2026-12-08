@@ -1804,14 +1804,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-17T10:04+09:00",
-   "slot": "10:00",
-   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/Df0tQc4ldTe",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-11-17T12:04+09:00",
    "slot": "12:00",
    "result": "12:00 EP.37 툰 게시 https://www.threads.com/@etf_hipo/post/Df07ApKjko9",
@@ -3002,22 +2994,15 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
-  }
- ],
- "pending_replies": [
-  {
-   "rid": "18031782080745130",
-   "post": "📖 오늘의 ETF 용어: MDD(최대낙폭)",
-   "username": "fin_chanchan",
-   "text": "하루에 4%ㅜㅜ 쎄다",
-   "date": "2026-12-08T20:49+09:00"
   },
   {
-   "rid": "18122155142090968",
-   "post": "🎬 하마가 본 영상: 커버드콜 ETF 오해 정리 (안상혁 차장)",
-   "username": "shim.space",
-   "text": "나는 분배율보다 분배금이 어디서 나오는지부터 봐! 상승 양보하는 구조인 것도 같이 봐야겠더라🦛",
-   "date": "2026-12-08T20:49+09:00"
+   "time": "2026-12-08T21:05+09:00",
+   "slot": "21:00",
+   "result": "게시 없음",
+   "replies": 2,
+   "hidden": 0,
+   "note": "21:00 콘텐츠 파일 없음"
   }
- ]
+ ],
+ "pending_replies": []
 }
