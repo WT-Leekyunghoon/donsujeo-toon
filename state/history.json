@@ -1498,6 +1498,14 @@
    "title": "하마의 ETF 도전기 - 동일가중편",
    "post_id": "17972871489193717",
    "permalink": "https://www.threads.com/@etf_hipo/post/DguGydUIbBs"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📖 오늘의 ETF 용어: 손실과 회복의 비대칭",
+   "post_id": "18042152075908863",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dguicimkf_U"
   }
  ],
  "replied": [
@@ -1821,14 +1829,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-18T12:03+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 콘텐츠 파일 없음"
-  },
   {
    "time": "2026-11-18T14:18+09:00",
    "slot": "12:00",
@@ -3020,6 +3020,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-09T21:06+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/Dguicimkf_U",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ],
  "pending_replies": []
