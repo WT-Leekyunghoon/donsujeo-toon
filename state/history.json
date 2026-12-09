@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 55,
+ "next_episode": 56,
  "episodes": [
   {
    "ep": 1,
@@ -550,6 +550,16 @@
    "post_id": "18119208815139931",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dgq_uOPEfQ5",
    "images": "queue/daily/2026-12-08/1200.png"
+  },
+  {
+   "ep": 55,
+   "date": "2026-12-09",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 금리 시소편",
+   "topic": "금리와 채권 가격(듀레이션)",
+   "post_id": "18049446677834168",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dgtkf3HDIzX",
+   "images": "queue/daily/2026-12-09/1200.png"
   }
  ],
  "posts": [
@@ -1804,14 +1814,6 @@
  ],
  "runs": [
   {
-   "time": "2026-11-17T17:04+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/Df1dSztnD9o",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-11-17T18:06+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3002,6 +3004,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-09T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.55 툰 게시 https://www.threads.com/@etf_hipo/post/Dgtkf3HDIzX",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
