@@ -1490,6 +1490,14 @@
    "title": "🎬 하마가 본 영상: 커버드콜 ETF 오해 정리 (안상혁 차장)",
    "post_id": "17947303509380963",
    "permalink": "https://www.threads.com/@etf_hipo/post/DgriAc7m_GT"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "17:00",
+   "kind": "news",
+   "title": "하마의 ETF 도전기 - 동일가중편",
+   "post_id": "17972871489193717",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DguGydUIbBs"
   }
  ],
  "replied": [
@@ -1813,14 +1821,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-11-18T09:05+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-11-18T10:14+09:00",
    "slot": "10:00",
@@ -3012,6 +3012,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-09T17:04+09:00",
+   "slot": "17:00",
+   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DguGydUIbBs",
+   "replies": 0,
+   "hidden": 0,
+   "note": "21:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
