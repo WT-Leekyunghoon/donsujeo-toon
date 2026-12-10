@@ -119,6 +119,16 @@ def main():
     state["last_run"] = now.isoformat(timespec="seconds")
     got = pick(now)
     if not got:
+        if TOKEN:  # 게시 없이 토큰 점검만 (계정 확인)
+            _, me = api("GET", "me", fields="id,username")
+            if "id" not in me:
+                fail(state, f"토큰 오류 — Threads 토큰 재발급 필요: {(me.get('error') or {}).get('message')}")
+            if me.get("username") != USERNAME:
+                fail(state, f"토큰의 계정이 @{me.get('username')} — @{USERNAME} 토큰이 아님")
+            state["account"].update(id=me["id"], username=USERNAME,
+                                    token_checked_at=now.isoformat(timespec="seconds"))
+            state["last_error"] = None
+            log(f"[token] OK @{USERNAME}")
         log("[done] 게시할 글 없음")
         save_and_push(state, "halmae: 실행 기록")
         return

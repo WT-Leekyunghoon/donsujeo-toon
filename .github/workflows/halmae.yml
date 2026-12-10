@@ -6,7 +6,7 @@ name: seoul-halmae
 on:
   push:
     branches: [main]
-    paths: ['halmae/queue/**']
+    paths: ['halmae/queue/**', 'tools/halmae_post.py']
   schedule:
     - cron: '17,47 1,9 * * *'
   workflow_dispatch:
