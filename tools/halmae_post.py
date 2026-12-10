@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "halmae" / "queue"
 STATE = ROOT / "halmae" / "state.json"
 API = "https://graph.threads.net/v1.0"
+RAW = "https://raw.githubusercontent.com/WT-Leekyunghoon/donsujeo-toon/main/"
 KST = ZoneInfo("Asia/Seoul")
 USERNAME = "seoul_halmae"
 REPO = os.environ.get("GITHUB_REPOSITORY", "WT-Leekyunghoon/donsujeo-toon")
@@ -153,11 +154,22 @@ def main():
     uid = me["id"]
     state["account"].update(id=uid, username=USERNAME)
 
-    _, c = api("POST", f"{uid}/threads", media_type="TEXT", text=text)
+    video = f.with_suffix(".mp4")
+    if video.exists():  # 같은 이름의 mp4 가 있으면 영상 글로 게시
+        url = RAW + video.relative_to(ROOT).as_posix()
+        for _ in range(20):  # push 직후 raw URL 반영 대기
+            if requests.head(url, timeout=15).status_code == 200:
+                break
+            time.sleep(6)
+        _, c = api("POST", f"{uid}/threads", media_type="VIDEO", video_url=url, text=text)
+        tries, wait = 40, 6   # 영상 처리 최대 4분
+    else:
+        _, c = api("POST", f"{uid}/threads", media_type="TEXT", text=text)
+        tries, wait = 10, 5
     if "id" not in c:
         fail(state, f"컨테이너 생성 실패: {(c.get('error') or {}).get('message')}")
-    for _ in range(10):
-        time.sleep(5)
+    for _ in range(tries):
+        time.sleep(wait)
         _, s = api("GET", c["id"], fields="status,error_message")
         if s.get("status") == "FINISHED":
             break
@@ -169,6 +181,7 @@ def main():
 
     f.rename(f.with_suffix(".done"))
     state["posts"].append({"date": date, "slot": slot, "id": p["id"], "text": text,
+                           "video": video.exists(),
                            "posted_at": datetime.now(KST).isoformat(timespec="seconds")})
     state["last_error"] = None
     maybe_refresh(state)
