@@ -1,0 +1,39 @@
+name: seoul-halmae
+
+# 서울할매(@seoul_halmae) 글 자동 게시 — 하마툰(toon.yml)과 완전히 분리.
+# Claude 예약 작업이 halmae/queue/<날짜>/1000.txt·1800.txt 를 push 하면 바로 게시한다.
+# cron 은 push 실행이 누락됐을 때의 예비(KST 10~11시, 18~19시).
+on:
+  push:
+    branches: [main]
+    paths: ['halmae/queue/**']
+  schedule:
+    - cron: '17,47 1,9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: halmae
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip -q install requests
+      - name: Git identity
+        run: |
+          git config user.name "halmae-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Post
+        env:
+          SEOUL_HALMAE_THREADS_TOKEN: ${{ secrets.SEOUL_HALMAE_THREADS_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python tools/halmae_post.py
