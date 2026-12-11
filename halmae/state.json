@@ -2,7 +2,7 @@
  "account": {
   "id": "29235611932755303",
   "username": "seoul_halmae",
-  "token_checked_at": "2026-12-11T17:48:23+09:00"
+  "token_checked_at": "2026-12-12T01:30:25+09:00"
  },
  "posts": [
   {
@@ -38,6 +38,6 @@
    "posted_at": "2026-12-11T17:52:39+09:00"
   }
  ],
- "last_run": "2026-12-11T17:52:27+09:00",
+ "last_run": "2026-12-12T01:30:25+09:00",
  "last_error": null
 }
