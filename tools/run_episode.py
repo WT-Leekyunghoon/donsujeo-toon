@@ -48,6 +48,7 @@ MAX_POSTS_PER_RUN = 1      # 한 번 실행에서 최대 1편 — 연달아 게�
 MIN_GAP_MINUTES = 100      # 직전 게시로부터 최소 간격(분). 안 지났으면 이번 실행은 게시 자체를 건너뛴다
 CATCHUP_MINUTES = 540      # 슬롯 시각보다 이만큼(분) 넘게 늦으면 그 회차는 포기
 CATCHUP_LAST_HOUR = 23     # KST 이 시각 이후에는 밀린 회차를 게시하지 않는다
+RESERVE_NOTES: list[str] = []   # 비축 툰을 꺼내 쓴 기록 (runs note 에 남김)
 
 
 # ---------- 유틸 ----------
@@ -216,7 +217,15 @@ def slot_due(hist: dict, date: str, slot: str) -> tuple[bool, str]:
         return False, f"{late // 60}시간 지연 → 이 회차 포기"
     kind = SLOT_TYPE.get(slot, "toon")
     if not daily_file(date, slot).exists():
-        return False, "콘텐츠 파일 없음"
+        _n: list[str] = []
+        try:
+            got = pull_reserve(date, slot, _n)
+        except Exception as e:
+            log("[reserve]", e)
+            got = False
+        if not got or not daily_file(date, slot).exists():
+            return False, "콘텐츠 파일 없음"
+        RESERVE_NOTES.extend(_n)
     if kind == "tip":
         src = TIP_SOURCE.get(slot)
         if src and not already_posted(hist, date, src):
@@ -238,6 +247,38 @@ def day_slots(date: str) -> dict[str, str]:
 
 def daily_file(date: str, slot: str) -> Path:
     return ROOT / "queue" / "daily" / date / (slot.replace(":", "") + ".json")
+
+
+def pull_reserve(date: str, slot: str, note: list[str]) -> bool:
+    """(2026-12-14) 그날 툰 파일이 없으면 비축 툰(queue/reserve/<이름>/1200.json+png)에서 가장 오래된 1편을
+    오늘 폴더로 옮겨 쓴다. 비축 툰은 특정 날짜에 묶이지 않는 내용이어야 한다. 옮겼으면 True."""
+    if SLOT_TYPE.get(slot) != "toon":
+        return False
+    stem = slot.replace(":", "")
+    rdir = ROOT / "queue" / "reserve"
+    cands = sorted(d for d in rdir.glob("*") if d.is_dir()
+                   and (d / f"{stem}.json").is_file() and (d / f"{stem}.png").is_file()) if rdir.is_dir() else []
+    if not cands:
+        return False
+    src = cands[0]
+    dst = ROOT / "queue" / "daily" / date
+    dst.mkdir(parents=True, exist_ok=True)
+    if any(dst.glob(f"{stem}*")):   # 이미 무언가 있으면 건드리지 않는다
+        return False
+    for f in sorted(src.iterdir()):
+        sh("git", "mv", str(f.relative_to(ROOT)), str((dst / f.name).relative_to(ROOT)))
+    spec_path = dst / f"{stem}.json"
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    spec["panels"] = [f"queue/daily/{date}/{stem}-{i}.png" for i in range(1, 5)]
+    spec.pop("image", None)
+    spec["from_reserve"] = src.name
+    spec_path.write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
+    left = len(cands) - 1
+    note.append(f"{slot} 파일 없음 → 비축 툰 '{src.name}' 사용(남은 비축 {left}편)")
+    git_push(f"{date} {stem} 비축 툰 사용: {src.name} (남은 {left}편)")
+    if left == 0:
+        notify("하마툰: 비축 툰 소진", f"{date} {slot} 에 마지막 비축 툰을 썼습니다. queue/reserve/ 를 채워 주세요.")
+    return True
 
 
 # ---------- 렌더·게시 ----------
@@ -623,6 +664,8 @@ def main():
                 time.sleep(30)
     slot = results[0].split(" ", 1)[0] if results else pick_slot(hist)
     ep_line = " | ".join(results) or "게시 없음"
+
+    note.extend(RESERVE_NOTES)
 
     n_rep, n_hid = handle_comments(hist)
 
