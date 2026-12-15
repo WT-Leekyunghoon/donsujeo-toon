@@ -23,6 +23,7 @@ USERNAME = "seoul_halmae"
 REPO = os.environ.get("GITHUB_REPOSITORY", "WT-Leekyunghoon/donsujeo-toon")
 TOKEN = os.environ.get("SEOUL_HALMAE_THREADS_TOKEN", "").strip()
 MAX_LEN = 500
+TOPIC_TAG = "재테크"  # Threads 주제 태그 (본문 밖 topic_tag 파라미터, 2026-12-15 사용자 결정)
 EARLY_MIN, STALE_MIN = 20, 300
 
 
@@ -161,10 +162,11 @@ def main():
             if requests.head(url, timeout=15).status_code == 200:
                 break
             time.sleep(6)
-        _, c = api("POST", f"{uid}/threads", media_type="VIDEO", video_url=url, text=text)
+        _, c = api("POST", f"{uid}/threads", media_type="VIDEO", video_url=url, text=text,
+                   topic_tag=TOPIC_TAG)
         tries, wait = 40, 6   # 영상 처리 최대 4분
     else:
-        _, c = api("POST", f"{uid}/threads", media_type="TEXT", text=text)
+        _, c = api("POST", f"{uid}/threads", media_type="TEXT", text=text, topic_tag=TOPIC_TAG)
         tries, wait = 10, 5
     if "id" not in c:
         fail(state, f"컨테이너 생성 실패: {(c.get('error') or {}).get('message')}")
