@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 64,
+ "next_episode": 65,
  "episodes": [
   {
    "ep": 1,
@@ -640,6 +640,16 @@
    "post_id": "17918957124582237",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhEvnB2kbtu",
    "images": "queue/daily/2026-12-18/1200.png"
+  },
+  {
+   "ep": 64,
+   "date": "2026-12-19",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 레버리지 장기 보유편",
+   "topic": "레버리지 ETF 장기 보유(일간 2배)",
+   "post_id": "18226337995346732",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhHUoL2joBa",
+   "images": "queue/daily/2026-12-19/1200.png"
   }
  ],
  "posts": [
@@ -1961,14 +1971,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-01T10:04+09:00",
-   "slot": "10:00",
-   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DgYwZjwDPfz",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-12-01T10:05+09:00",
    "slot": "10:00",
    "result": "게시 없음",
@@ -3159,6 +3161,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-19T12:06+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.64 툰 게시 https://www.threads.com/@etf_hipo/post/DhHUoL2joBa",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
