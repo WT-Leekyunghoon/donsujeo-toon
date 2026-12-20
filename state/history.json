@@ -1662,6 +1662,14 @@
    "title": "📖 이번 주 ETF 용어: 파킹형 ETF",
    "post_id": "18035164670691512",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhISW3mEdKS"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📌 다음 주 체크포인트: 결제일(T+2)과 연말 휴장",
+   "post_id": "18121342235119490",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhK2ymFIf-b"
   }
  ],
  "replied": [
@@ -1989,14 +1997,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-02T10:04+09:00",
-   "slot": "10:00",
-   "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DgbVLihGmnd",
-   "replies": 0,
-   "hidden": 0,
-   "note": "12:00 이후는 다음 실행에서 이어서"
-  },
   {
    "time": "2026-12-02T10:05+09:00",
    "slot": "10:00",
@@ -3185,6 +3185,14 @@
    "time": "2026-12-20T17:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-20T21:02+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhK2ymFIf-b",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
