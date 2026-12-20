@@ -1998,14 +1998,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-02T12:05+09:00",
-   "slot": "12:00",
-   "result": "12:00 EP.48 툰 게시 https://www.threads.com/@etf_hipo/post/Dgbi9m5FExs",
-   "replies": 0,
-   "hidden": 0,
-   "note": "17:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-12-02T12:06+09:00",
    "slot": "12:00",
    "result": "게시 없음",
@@ -3196,6 +3188,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 3분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-21T02:13+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ],
  "pending_replies": []
