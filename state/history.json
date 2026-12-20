@@ -1990,14 +1990,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-02T09:05+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-02T10:04+09:00",
    "slot": "10:00",
    "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DgbVLihGmnd",
@@ -3183,6 +3175,14 @@
   },
   {
    "time": "2026-12-20T15:10+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-20T17:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
    "replies": 0,
