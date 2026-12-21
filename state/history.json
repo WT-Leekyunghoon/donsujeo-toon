@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 66,
+ "next_episode": 67,
  "episodes": [
   {
    "ep": 1,
@@ -660,6 +660,16 @@
    "post_id": "18115796933569664",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhJ5boHDDAd",
    "images": "queue/daily/2026-12-20/1200.png"
+  },
+  {
+   "ep": 66,
+   "date": "2026-12-21",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 유동성공급자편",
+   "topic": "유동성공급자(LP)",
+   "post_id": "18178794592457169",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhMeCl8DAJz",
+   "images": "queue/daily/2026-12-21/1200.png"
   }
  ],
  "posts": [
@@ -1989,7 +1999,8 @@
   "18636863242010117",
   "18642852109000676",
   "18643373467049860",
-  "18645155914010348"
+  "18645155914010348",
+  "18659399776013528"
  ],
  "hidden": [
   "18112782721885764",
@@ -1997,14 +2008,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-02T16:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-12-02T17:04+09:00",
    "slot": "17:00",
@@ -3196,7 +3199,23 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-21T12:04+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.66 툰 게시 https://www.threads.com/@etf_hipo/post/DhMeCl8DAJz",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261215-유동성공급자' 사용(남은 비축 1편)"
   }
  ],
- "pending_replies": []
+ "pending_replies": [
+  {
+   "rid": "18659399776013528",
+   "post": "📌 다음 주 체크포인트: 결제일(T+2)과 연말 휴장",
+   "username": "soh22.j",
+   "text": "오늘도 화이팅",
+   "date": "2026-12-21T12:04+09:00"
+  }
+ ]
 }
