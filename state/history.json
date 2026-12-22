@@ -1706,6 +1706,14 @@
    "title": "🔎 오늘 새로 상장한 ETF 8종 3줄 요점",
    "post_id": "18441425392146287",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhPlHj7FTjS"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📖 오늘의 ETF 용어: 종목 집중도",
+   "post_id": "18097238183221761",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhQAzNoFF5b"
   }
  ],
  "replied": [
@@ -2035,14 +2043,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-04T12:05+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
   {
    "time": "2026-12-04T16:06+09:00",
    "slot": "17:00",
@@ -3231,6 +3231,14 @@
    "time": "2026-12-22T19:04+09:00",
    "slot": "21:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-22T21:06+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhQAzNoFF5b",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
