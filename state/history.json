@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 67,
+ "next_episode": 68,
  "episodes": [
   {
    "ep": 1,
@@ -670,6 +670,16 @@
    "post_id": "18178794592457169",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhMeCl8DAJz",
    "images": "queue/daily/2026-12-21/1200.png"
+  },
+  {
+   "ep": 67,
+   "date": "2026-12-22",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 복리편",
+   "topic": "복리",
+   "post_id": "17885089344632153",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhPC1eDjBWj",
+   "images": "queue/daily/2026-12-22/1200.png"
   }
  ],
  "posts": [
@@ -2018,14 +2028,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-03T17:05+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DgeqH_HFoZq",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-03T17:06+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3216,6 +3218,14 @@
    "replies": 1,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-22T12:04+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.67 툰 게시 https://www.threads.com/@etf_hipo/post/DhPC1eDjBWj",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261216-복리' 사용(남은 비축 0편)"
   }
  ],
  "pending_replies": []
