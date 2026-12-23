@@ -156,14 +156,17 @@ def main():
     state["account"].update(id=uid, username=USERNAME)
 
     video = f.with_suffix(".mp4")
-    if video.exists():  # 같은 이름의 mp4 가 있으면 영상 글로 게시
-        url = RAW + video.relative_to(ROOT).as_posix()
+    image = f.with_suffix(".png")
+    media = video if video.exists() else image
+    if media.exists():  # 같은 이름의 mp4 가 있으면 영상 글, png 가 있으면 이미지 글로 게시
+        kind = "video" if media == video else "image"
+        url = RAW + media.relative_to(ROOT).as_posix()
         for _ in range(20):  # push 직후 raw URL 반영 대기
             if requests.head(url, timeout=15).status_code == 200:
                 break
             time.sleep(6)
-        _, c = api("POST", f"{uid}/threads", media_type="VIDEO", video_url=url, text=text,
-                   topic_tag=TOPIC_TAG)
+        _, c = api("POST", f"{uid}/threads", media_type=kind.upper(), text=text,
+                   topic_tag=TOPIC_TAG, **{f"{kind}_url": url})
         tries, wait = 40, 6   # 영상 처리 최대 4분
     else:
         _, c = api("POST", f"{uid}/threads", media_type="TEXT", text=text, topic_tag=TOPIC_TAG)
@@ -183,7 +186,7 @@ def main():
 
     f.rename(f.with_suffix(".done"))
     state["posts"].append({"date": date, "slot": slot, "id": p["id"], "text": text,
-                           "video": video.exists(),
+                           "video": video.exists(), "image": not video.exists() and image.exists(),
                            "posted_at": datetime.now(KST).isoformat(timespec="seconds")})
     state["last_error"] = None
     maybe_refresh(state)
