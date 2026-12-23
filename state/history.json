@@ -2044,14 +2044,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-05T17:05+09:00",
-   "slot": "17:00",
-   "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/Dgjzx5ynG9l",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-05T17:58+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3237,6 +3229,14 @@
   },
   {
    "time": "2026-12-23T16:08+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 콘텐츠 파일 없음"
+  },
+  {
+   "time": "2026-12-23T17:03+09:00",
    "slot": "17:00",
    "result": "게시 없음",
    "replies": 0,
