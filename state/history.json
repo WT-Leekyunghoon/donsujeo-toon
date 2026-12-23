@@ -2062,14 +2062,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-06T12:06+09:00",
-   "slot": "12:00",
-   "result": "12:00 EP.52 툰 게시 https://www.threads.com/@etf_hipo/post/Dgl2PV1FVrY",
-   "replies": 0,
-   "hidden": 0,
-   "note": "17:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-12-06T17:06+09:00",
    "slot": "17:00",
    "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/DgmYlGMG_ID",
@@ -3260,6 +3252,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-23T23:50+09:00",
+   "slot": "21:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 6시간 지연 → 이 회차 포기"
   }
  ],
  "pending_replies": []
