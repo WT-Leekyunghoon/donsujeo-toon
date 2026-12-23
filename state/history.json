@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 68,
+ "next_episode": 69,
  "episodes": [
   {
    "ep": 1,
@@ -680,6 +680,16 @@
    "post_id": "17885089344632153",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhPC1eDjBWj",
    "images": "queue/daily/2026-12-22/1200.png"
+  },
+  {
+   "ep": 68,
+   "date": "2026-12-23",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 기초지수편",
+   "topic": "기초지수(코스피 vs 코스피200)",
+   "post_id": "18103734344450567",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhSYKrCG95n",
+   "images": "queue/daily/2026-12-23/1200.png"
   }
  ],
  "posts": [
@@ -2044,14 +2054,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-06T02:54+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-06T10:05+09:00",
    "slot": "10:00",
    "result": "10:00 news 게시 https://www.threads.com/@etf_hipo/post/DglofHaEZ0N",
@@ -3242,6 +3244,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "12:00 콘텐츠 파일 없음"
+  },
+  {
+   "time": "2026-12-23T19:09+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.68 툰 게시 https://www.threads.com/@etf_hipo/post/DhSYKrCG95n",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
