@@ -2070,14 +2070,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-07T16:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-07T17:04+09:00",
    "slot": "17:00",
    "result": "17:00 news 게시 https://www.threads.com/@etf_hipo/post/Dgo9NhZG_dz",
@@ -3268,6 +3260,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "직전 게시 50분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
+  },
+  {
+   "time": "2026-12-24T21:05+09:00",
+   "slot": "21:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 9시간 지연 → 이 회차 포기"
   }
  ],
  "pending_replies": []
