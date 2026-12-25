@@ -1740,6 +1740,14 @@
    "title": "📖 오늘의 ETF 용어: 스타일 ETF(대형주·중소형주)",
    "post_id": "17894420445475583",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhU2sUakVxN"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "09:30",
+   "kind": "news",
+   "title": "🎄 메리 크리스마스",
+   "post_id": "18097273493293747",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhWxgJ8lP7W"
   }
  ],
  "replied": [
@@ -2069,14 +2077,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-07T17:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
   {
    "time": "2026-12-07T18:44+09:00",
    "slot": "17:00",
@@ -3268,6 +3268,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-25T12:07+09:00",
+   "slot": "09:30",
+   "result": "09:30 news 게시 https://www.threads.com/@etf_hipo/post/DhWxgJ8lP7W",
+   "replies": 0,
+   "hidden": 0,
+   "note": "12:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
