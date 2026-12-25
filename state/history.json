@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 69,
+ "next_episode": 70,
  "episodes": [
   {
    "ep": 1,
@@ -690,6 +690,16 @@
    "post_id": "18103734344450567",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhSYKrCG95n",
    "images": "queue/daily/2026-12-23/1200.png"
+  },
+  {
+   "ep": 69,
+   "date": "2026-12-25",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 크리스마스 선물편",
+   "topic": "선물 ETF(선물 계약을 담는 ETF)",
+   "post_id": "18145777963714357",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhXQhxikRku",
+   "images": "queue/daily/2026-12-25/1200.png"
   }
  ],
  "posts": [
@@ -2078,14 +2088,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-07T18:44+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-08T08:47+09:00",
    "slot": "10:00",
    "result": "게시 없음",
@@ -3276,6 +3278,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "12:00 이후는 다음 실행에서 이어서"
+  },
+  {
+   "time": "2026-12-25T16:38+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.69 툰 게시 https://www.threads.com/@etf_hipo/post/DhXQhxikRku",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
