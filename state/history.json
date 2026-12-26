@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 70,
+ "next_episode": 71,
  "episodes": [
   {
    "ep": 1,
@@ -700,6 +700,16 @@
    "post_id": "18145777963714357",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhXQhxikRku",
    "images": "queue/daily/2026-12-25/1200.png"
+  },
+  {
+   "ep": 70,
+   "date": "2026-12-26",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 붕어빵 물가편",
+   "topic": "물가와 돈의 가치(인플레이션)",
+   "post_id": "18024985382952463",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhZWLSLjYDz",
+   "images": "queue/daily/2026-12-26/1200.png"
   }
  ],
  "posts": [
@@ -1990,6 +2000,7 @@
   "18131579653697014",
   "18131784763688071",
   "18131922955690025",
+  "18132164761859074",
   "18132238346499404",
   "18132490291705697",
   "18132503347803376",
@@ -2095,14 +2106,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-08T10:05+09:00",
-   "slot": "10:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
   {
    "time": "2026-12-08T12:05+09:00",
    "slot": "12:00",
@@ -3294,7 +3297,23 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-26T12:06+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.70 툰 게시 https://www.threads.com/@etf_hipo/post/DhZWLSLjYDz",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
- "pending_replies": []
+ "pending_replies": [
+  {
+   "rid": "18132164761859074",
+   "post": "📖 오늘의 ETF 용어: 산타 랠리",
+   "username": "dnadviser",
+   "text": "'크리스마스엔 눈 온다'랑 같은 속담이라는 비유 딱이다. 오른 해만 기억하기 쉽다는 비버 체크까지 붙여 줘서 속설을 어떻게 봐야 할지 깔끔하게 정리돼 🦛",
+   "date": "2026-12-26T12:06+09:00"
+  }
+ ]
 }
