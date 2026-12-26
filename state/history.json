@@ -1776,6 +1776,14 @@
    "title": "📖 오늘의 ETF 용어: 산타 랠리",
    "post_id": "18088592435724800",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhXvKq3kdNO"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📖 이번 주 ETF 용어: 연금계좌 세액공제",
+   "post_id": "18031460927924293",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhaT9vqERQc"
   }
  ],
  "replied": [
@@ -2106,14 +2114,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-08T16:03+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-12-08T17:04+09:00",
    "slot": "17:00",
@@ -3303,6 +3303,14 @@
    "slot": "17:00",
    "result": "게시 없음",
    "replies": 1,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-26T21:06+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhaT9vqERQc",
+   "replies": 0,
    "hidden": 0,
    "note": "ok"
   }
