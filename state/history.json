@@ -1794,6 +1794,14 @@
    "title": "📖 이번 주 ETF 용어: 연금계좌 세액공제",
    "post_id": "18031460927924293",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhaT9vqERQc"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📌 다음 주 체크포인트: 마지막 거래일과 새해 첫 개장",
+   "post_id": "18104034275448439",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dhc4uXMFcet"
   }
  ],
  "replied": [
@@ -2125,14 +2133,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-09T08:28+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
   {
    "time": "2026-12-09T09:08+09:00",
    "slot": "12:00",
@@ -3321,6 +3321,14 @@
    "time": "2026-12-27T17:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-27T21:05+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/Dhc4uXMFcet",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
