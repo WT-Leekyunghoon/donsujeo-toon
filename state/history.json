@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 71,
+ "next_episode": 72,
  "episodes": [
   {
    "ep": 1,
@@ -710,6 +710,16 @@
    "post_id": "18024985382952463",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhZWLSLjYDz",
    "images": "queue/daily/2026-12-26/1200.png"
+  },
+  {
+   "ep": 71,
+   "date": "2026-12-27",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 이름 읽는 법편",
+   "topic": "ETF 이름 읽는 법",
+   "post_id": "18117336956266158",
+   "permalink": "https://www.threads.com/@etf_hipo/post/Dhb7EgpILL7",
+   "images": "queue/daily/2026-12-27/1200.png"
   }
  ],
  "posts": [
@@ -2116,14 +2126,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-08T17:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
-  {
    "time": "2026-12-08T20:49+09:00",
    "slot": "21:00",
    "result": "게시 없음",
@@ -3314,15 +3316,15 @@
    "replies": 0,
    "hidden": 0,
    "note": "17:00 6시간 지연 → 이 회차 포기"
+  },
+  {
+   "time": "2026-12-27T12:07+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.71 툰 게시 https://www.threads.com/@etf_hipo/post/Dhb7EgpILL7",
+   "replies": 1,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
- "pending_replies": [
-  {
-   "rid": "18112473842370671",
-   "post": "📖 이번 주 ETF 용어: 연금계좌 세액공제",
-   "username": "leeloo.log",
-   "text": "한도 남았으면 ISA 만기자금을 60일 안에 연금계좌로 옮겨봐. 전환액의 10%, 최대 300만 원이 900만 원 한도와 별도로 추가 세액공제 대상이 돼. 3천만 원이면 16.5% 기준 49만 5천 원이 더 줄어.",
-   "date": "2026-12-26T23:26+09:00"
-  }
- ]
+ "pending_replies": []
 }
