@@ -2160,14 +2160,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-10T16:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-10T17:04+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3355,6 +3347,14 @@
    "time": "2026-12-28T21:06+09:00",
    "slot": "21:00",
    "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhfdinRIJu1",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-29T03:55+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
