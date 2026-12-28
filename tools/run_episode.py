@@ -491,8 +491,10 @@ def handle_comments(hist: dict):
     hidden = set(hist.get("hidden", []))
     n_replied = n_hidden = 0
     me = hist["account"]["username"]
-    rows = [r for r in hist["episodes"] + hist.get("posts", []) if r.get("post_id")]
-    for e in rows[-15:]:
+    # 2026-12-28 수정: 예전엔 episodes+posts 를 이어 붙인 뒤 끝 15개만 봐서 최근 툰 댓글이 빠졌다 → 툰·글 각각 최근 것을 본다
+    eps = [r for r in hist["episodes"] if r.get("post_id")][-10:]
+    pts = [r for r in hist.get("posts", []) if r.get("post_id")][-12:]
+    for e in eps + pts:
         _, d = api("GET", f"{e['post_id']}/replies",
                    fields="id,text,username", limit="50")
         for rp in d.get("data", []):
