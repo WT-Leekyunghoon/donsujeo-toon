@@ -2146,14 +2146,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-09T21:06+09:00",
-   "slot": "21:00",
-   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/Dguicimkf_U",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-09T21:39+09:00",
    "slot": "21:00",
    "result": "게시 없음",
@@ -3339,6 +3331,14 @@
   },
   {
    "time": "2026-12-28T16:59+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-28T17:03+09:00",
    "slot": "17:00",
    "result": "게시 없음",
    "replies": 0,
