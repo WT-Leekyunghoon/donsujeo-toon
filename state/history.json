@@ -2181,14 +2181,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-12T12:06+09:00",
-   "slot": "12:00",
-   "result": "12:00 EP.58 툰 게시 https://www.threads.com/@etf_hipo/post/Dg1TBQPjVx6",
-   "replies": 1,
-   "hidden": 0,
-   "note": "17:00 이후는 다음 실행에서 이어서"
-  },
-  {
    "time": "2026-12-12T17:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3376,6 +3368,14 @@
    "time": "2026-12-29T21:06+09:00",
    "slot": "21:00",
    "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhiCY1MICLM",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-30T01:45+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
