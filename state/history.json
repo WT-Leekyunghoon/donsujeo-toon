@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 73,
+ "next_episode": 74,
  "episodes": [
   {
    "ep": 1,
@@ -730,6 +730,16 @@
    "post_id": "18481997815139671",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dhefm1hIG6o",
    "images": "queue/daily/2026-12-28/1200.png"
+  },
+  {
+   "ep": 73,
+   "date": "2026-12-29",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 공시편",
+   "topic": "공시",
+   "post_id": "18014052711040237",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhhEfslDkeh",
+   "images": "queue/daily/2026-12-29/1200.png"
   }
  ],
  "posts": [
@@ -2160,14 +2170,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-10T17:05+09:00",
-   "slot": "17:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-10T21:06+09:00",
    "slot": "21:00",
    "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DgxHOjWG667",
@@ -3358,6 +3360,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-29T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.73 툰 게시 https://www.threads.com/@etf_hipo/post/DhhEfslDkeh",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서"
   }
  ],
  "pending_replies": []
