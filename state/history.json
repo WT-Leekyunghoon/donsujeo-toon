@@ -2200,14 +2200,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-14T13:41+09:00",
-   "slot": "12:00",
-   "result": "12:00 게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "게시 실패: 이미지 컨테이너 실패: {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'AFJv1xYOy53QoW9huKPzmgP'}"
-  },
-  {
    "time": "2026-12-14T13:48+09:00",
    "slot": "12:00",
    "result": "12:00 게시 없음",
@@ -3395,6 +3387,14 @@
    "time": "2026-12-30T21:07+09:00",
    "slot": "21:00",
    "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhknPUdIN5Q",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2026-12-31T00:59+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
