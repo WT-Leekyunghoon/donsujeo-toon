@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 74,
+ "next_episode": 75,
  "episodes": [
   {
    "ep": 1,
@@ -740,6 +740,16 @@
    "post_id": "18014052711040237",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhhEfslDkeh",
    "images": "queue/daily/2026-12-29/1200.png"
+  },
+  {
+   "ep": 74,
+   "date": "2026-12-30",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 겹치는 종목편",
+   "topic": "ETF 중복 종목",
+   "post_id": "17971295021982659",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhjpOX-DNH5",
+   "images": "queue/daily/2026-12-30/1200.png"
   }
  ],
  "posts": [
@@ -2181,14 +2191,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-12T21:04+09:00",
-   "slot": "21:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "21:00 콘텐츠 파일 없음"
-  },
-  {
    "time": "2026-12-13T00:32+09:00",
    "slot": "12:00",
    "result": "게시 없음",
@@ -3379,6 +3381,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-30T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.74 툰 게시 https://www.threads.com/@etf_hipo/post/DhjpOX-DNH5",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261217-겹치는종목' 사용(남은 비축 6편)"
   }
  ],
  "pending_replies": []
