@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 75,
+ "next_episode": 76,
  "episodes": [
   {
    "ep": 1,
@@ -750,6 +750,16 @@
    "post_id": "17971295021982659",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhjpOX-DNH5",
    "images": "queue/daily/2026-12-30/1200.png"
+  },
+  {
+   "ep": 75,
+   "date": "2026-12-31",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 결제일편",
+   "topic": "결제일",
+   "post_id": "18350280400285552",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhmOCEQDSX_",
+   "images": "queue/daily/2026-12-31/1200.png"
   }
  ],
  "posts": [
@@ -2201,14 +2211,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-14T14:26+09:00",
-   "slot": "12:00",
-   "result": "12:00 게시 없음 | 21:00 게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "게시 실패: 이미지 컨테이너 실패: HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30); news 게시 실패: publish 실패: {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'A1jBDJKR0XYUEuljJV5NlM5'}"
-  },
-  {
    "time": "2026-12-14T16:03+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3399,6 +3401,14 @@
    "replies": 1,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-31T12:05+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.75 툰 게시 https://www.threads.com/@etf_hipo/post/DhmOCEQDSX_",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261218-결제일' 사용(남은 비축 6편)"
   }
  ],
  "pending_replies": []
