@@ -2201,14 +2201,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-14T14:02+09:00",
-   "slot": "12:00",
-   "result": "12:00 게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "게시 실패: 이미지 컨테이너 실패: HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30)"
-  },
-  {
    "time": "2026-12-14T14:26+09:00",
    "slot": "12:00",
    "result": "12:00 게시 없음 | 21:00 게시 없음",
@@ -3399,15 +3391,15 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2026-12-31T09:06+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
+   "replies": 1,
+   "hidden": 0,
+   "note": "ok"
   }
  ],
- "pending_replies": [
-  {
-   "rid": "18110466164365017",
-   "post": "하마의 ETF 도전기 - 이름 읽는 법편",
-   "username": "chanchan.7123",
-   "text": "커버드콜..",
-   "date": "2026-12-31T09:04+09:00"
-  }
- ]
+ "pending_replies": []
 }
