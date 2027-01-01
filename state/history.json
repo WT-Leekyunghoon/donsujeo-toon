@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 76,
+ "next_episode": 77,
  "episodes": [
   {
    "ep": 1,
@@ -760,6 +760,16 @@
    "post_id": "18350280400285552",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhmOCEQDSX_",
    "images": "queue/daily/2026-12-31/1200.png"
+  },
+  {
+   "ep": 76,
+   "date": "2027-01-01",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 만기 있는 ETF편",
+   "topic": "만기매칭형 채권 ETF",
+   "post_id": "18097297964239098",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhozAU2Dkwr",
+   "images": "queue/daily/2027-01-01/1200.png"
   }
  ],
  "posts": [
@@ -2228,14 +2238,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-15T12:05+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
-  {
    "time": "2026-12-15T16:04+09:00",
    "slot": "17:00",
    "result": "게시 없음",
@@ -3426,6 +3428,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "12:00 이후는 다음 실행에서 이어서"
+  },
+  {
+   "time": "2027-01-01T12:06+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.76 툰 게시 https://www.threads.com/@etf_hipo/post/DhozAU2Dkwr",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261219-만기있는ETF' 사용(남은 비축 5편)"
   }
  ],
  "pending_replies": []
