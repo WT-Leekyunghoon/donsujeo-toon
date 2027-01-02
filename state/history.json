@@ -1910,6 +1910,14 @@
    "title": "📖 오늘의 ETF 용어: 자산배분",
    "post_id": "18101804777151784",
    "permalink": "https://www.threads.com/@etf_hipo/post/Dhpwv3AF1EI"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "21:00",
+   "kind": "news",
+   "title": "📖 이번 주 ETF 용어: 투자위험등급",
+   "post_id": "18036036314689077",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhsVemUFEeP"
   }
  ],
  "replied": [
@@ -2256,14 +2264,6 @@
   "18396744616160431"
  ],
  "runs": [
-  {
-   "time": "2026-12-16T12:05+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "직전 게시 1분 전 → 100분 간격 미달, 이번 실행 게시 건너뜀"
-  },
   {
    "time": "2026-12-16T16:04+09:00",
    "slot": "17:00",
@@ -3452,6 +3452,14 @@
    "time": "2027-01-02T17:05+09:00",
    "slot": "17:00",
    "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
+  },
+  {
+   "time": "2027-01-02T21:05+09:00",
+   "slot": "21:00",
+   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/DhsVemUFEeP",
    "replies": 0,
    "hidden": 0,
    "note": "ok"
