@@ -2247,14 +2247,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-15T21:05+09:00",
-   "slot": "21:00",
-   "result": "21:00 news 게시 https://www.threads.com/@etf_hipo/post/Dg9_MNIpXGK",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-16T05:14+09:00",
    "slot": "12:00",
    "result": "게시 없음",
@@ -3445,15 +3437,15 @@
    "replies": 0,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2027-01-02T09:56+09:00",
+   "slot": "12:00",
+   "result": "게시 없음",
+   "replies": 1,
+   "hidden": 0,
+   "note": "ok"
   }
  ],
- "pending_replies": [
-  {
-   "rid": "18209495818377878",
-   "post": "📖 오늘의 ETF 용어: 자산배분",
-   "username": "leeloo.log",
-   "text": "IRP랑 DC형은 위험자산을 적립금의 70%까지만 담을 수 있고, 나머지 30%는 채권·예금으로 채워야 돼. 적격 TDF는 100%까지 되고, 연금저축은 이런 한도가 없어.",
-   "date": "2027-01-02T01:35+09:00"
-  }
- ]
+ "pending_replies": []
 }
