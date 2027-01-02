@@ -2257,14 +2257,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-16T09:11+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-16T12:04+09:00",
    "slot": "12:00",
    "result": "12:00 EP.61 툰 게시 https://www.threads.com/@etf_hipo/post/Dg_mCZBjulX",
@@ -3455,6 +3447,14 @@
    "replies": 0,
    "hidden": 0,
    "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261224-3-투자기간' 사용(남은 비축 4편)"
+  },
+  {
+   "time": "2027-01-02T16:41+09:00",
+   "slot": "17:00",
+   "result": "게시 없음",
+   "replies": 0,
+   "hidden": 0,
+   "note": "ok"
   }
  ],
  "pending_replies": []
