@@ -9,7 +9,7 @@
   "17:00",
   "21:00"
  ],
- "next_episode": 77,
+ "next_episode": 78,
  "episodes": [
   {
    "ep": 1,
@@ -770,6 +770,16 @@
    "post_id": "18097297964239098",
    "permalink": "https://www.threads.com/@etf_hipo/post/DhozAU2Dkwr",
    "images": "queue/daily/2027-01-01/1200.png"
+  },
+  {
+   "ep": 77,
+   "date": "2027-01-02",
+   "slot": "12:00",
+   "title": "하마의 ETF 도전기 - 투자 기간편",
+   "topic": "투자 기간(쓸 날짜에 따른 돈 나누기)",
+   "post_id": "17988275823127963",
+   "permalink": "https://www.threads.com/@etf_hipo/post/DhrXwzVnJ9b",
+   "images": "queue/daily/2027-01-02/1200.png"
   }
  ],
  "posts": [
@@ -2247,14 +2257,6 @@
  ],
  "runs": [
   {
-   "time": "2026-12-16T05:14+09:00",
-   "slot": "12:00",
-   "result": "게시 없음",
-   "replies": 0,
-   "hidden": 0,
-   "note": "ok"
-  },
-  {
    "time": "2026-12-16T09:11+09:00",
    "slot": "12:00",
    "result": "게시 없음",
@@ -3445,6 +3447,14 @@
    "replies": 1,
    "hidden": 0,
    "note": "ok"
+  },
+  {
+   "time": "2027-01-02T12:06+09:00",
+   "slot": "12:00",
+   "result": "12:00 EP.77 툰 게시 https://www.threads.com/@etf_hipo/post/DhrXwzVnJ9b",
+   "replies": 0,
+   "hidden": 0,
+   "note": "17:00 이후는 다음 실행에서 이어서; 12:00 파일 없음 → 비축 툰 '20261224-3-투자기간' 사용(남은 비축 4편)"
   }
  ],
  "pending_replies": []
